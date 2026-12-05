@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M481B/M481B.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M481B-Cue-Oscillator-Re-entry-Module/PINOUTS/M481B.rto144.json",
   "Modules/AMPLIFIERS/M481B/MANUALS/1982 - M481B - Cue OSC Re-entry Module.pdf"
  ],
  "pins": [
@@ -88,6 +88,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M481B.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M481B-Cue-Oscillator-Re-entry-Module/PINOUTS/M481B.pins.json"
  }
 }
