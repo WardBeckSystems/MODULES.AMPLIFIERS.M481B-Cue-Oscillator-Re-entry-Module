@@ -16,6 +16,8 @@ Ward-Beck Systems M481B, 1982|15. Wiki page: [M481B on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [8 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1982 - M481B - Cue OSC Re-entry Module.pdf](MANUALS/1982%20-%20M481B%20-%20Cue%20OSC%20Re-entry%20Module.pdf) page 2 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
